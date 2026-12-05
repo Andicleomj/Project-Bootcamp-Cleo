@@ -64,6 +64,14 @@ describe("Pengujian halaman Recruitment OrangeHRM", () => {
     recruitment.verifyCandidateNameEmpty();
   });
 
+  // TC06 - Tambah kandidat tanpa mengisi field wajib
+  it("TC06 - Tambah kandidat tanpa mengisi field wajib", () => {
+    recruitment.visitRecruitment();
+    recruitment.clickAdd();
+    recruitment.clickSave();
+    recruitment.verifyRequiredError();
+  });
+
   // TC07 - Tambah kandidat dengan format email tidak valid
   it("TC07 - Tambah kandidat dengan format email tidak valid", function () {
     recruitment.visitRecruitment();

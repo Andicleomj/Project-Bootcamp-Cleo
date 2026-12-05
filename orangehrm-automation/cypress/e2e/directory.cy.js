@@ -48,7 +48,11 @@ describe("Pengujian halaman Directory OrangeHRM", () => {
 
     directory.enterEmployeeName(this.directoryData.employeeInvalid);
 
+    directory.interceptSearchEmployee();
+
     directory.clickSearch();
+
+    cy.wait("@searchEmployee");
 
     directory.verifyNoRecordsFound();
   });
@@ -68,7 +72,11 @@ describe("Pengujian halaman Directory OrangeHRM", () => {
 
     directory.enterEmployeeName(this.directoryData.employeeSpecial);
 
+    directory.interceptSearchEmployee();
+
     directory.clickSearch();
+
+    cy.wait("@searchEmployee");
 
     directory.verifyNoRecordsFound();
   });
@@ -79,7 +87,11 @@ describe("Pengujian halaman Directory OrangeHRM", () => {
 
     directory.enterEmployeeName(this.directoryData.employeeNumber);
 
+    directory.interceptSearchEmployee();
+
     directory.clickSearch();
+
+    cy.wait("@searchEmployee");
 
     directory.verifyNoRecordsFound();
   });
