@@ -1,0 +1,10 @@
+{
+  "jobTitle": "Software Engineer",
+  "status": "Shortlisted",
+  "candidateSearch": "a",
+  "firstName": "Cleo",
+  "lastName": "Tester",
+  "emailValid": "cleo.qa@example.com",
+  "emailInvalid": "cleo-format-salah",
+  "contactNumber": "08123456789"
+}

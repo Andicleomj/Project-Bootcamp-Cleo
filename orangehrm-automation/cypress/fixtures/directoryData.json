@@ -1,0 +1,8 @@
+{
+  "employeeValid": "a",
+  "employeeInvalid": "CleoXYZ987",
+  "employeeSpecial": "@#$%",
+  "employeeNumber": "20261205",
+  "employeeLong": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz",
+  "employeeEmpty": ""
+}
